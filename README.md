@@ -198,7 +198,6 @@ Feedstock Maintainers
 =====================
 
 * [@amruthesht](https://github.com/amruthesht/)
-* [@hcho38](https://github.com/hcho38/)
 * [@ljwoods2](https://github.com/ljwoods2/)
 * [@orbeckst](https://github.com/orbeckst/)
 

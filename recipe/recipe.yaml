@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: imdclient
-  version: "0.2.4"
+  version: "0.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/imdclient-${{ version }}.tar.gz
-  sha256: ec8adf3eca29a1b8abcf784226f2832aa63474bed1c6be9dc79d3e6dd0b8fc74
+  sha256: 5bc8028b1e4bfcc0c042bbf182dfba17c46409ce513bd83714944af70fdcaa13
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
